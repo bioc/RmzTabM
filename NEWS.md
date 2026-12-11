@@ -1,5 +1,10 @@
 # RmzTabM version 1.0
 
+## Changes in version 1.0.3
+
+- Format `ms_run-location` as URI aligning with the
+  [documentation](https://hupo-psi.github.io/mzTab-M/mztabm/2.1/developers/specification.html#ms_run1-n-location).
+
 ## Changes in version 1.0.2
 
 - Update/fix to the updated mzTab-M 2.1 standard.
